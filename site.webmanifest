@@ -1,7 +1,7 @@
 {
   "name": "Swell Memories",
   "short_name": "Swell",
-  "description": "Swell Memories turns your camera roll into a feed you actually want to scroll. Now and then a wave of old memories washes over you: a day, a trip or a summer. Your photos never leave your phone.",
+  "description": "Swell Memories turns your camera roll into a feed you actually want to scroll. Now and then a wave of old memories washes over you: a day, a trip or a summer. Your photos stay on your phone, unless you send them to a friend.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0E0D0C",
